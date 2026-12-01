@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: preprocess-privacy-evaluation-service
-          image: ghcr.io/emeralds-horizon/privacy-evaluator-preprocessing:sha-fcea38b
+          image: ghcr.io/emeralds-horizon/privacy-evaluator-preprocessing:sha-c94edfd
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
