@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: privacy-evaluation-service
-          image: ghcr.io/emeralds-horizon/privacy-evaluator:sha-c6e025b
+          image: ghcr.io/emeralds-horizon/privacy-evaluator:sha-98ac952
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
